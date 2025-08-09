@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="LoanCalculatorGUI:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/LoanCalculatorGUI_jar</output-path>
+    <root id="archive" name="LoanCalculatorGUI.jar">
+      <element id="module-output" name="LoanCalculatorGUI" />
+    </root>
+  </artifact>
+</component>
